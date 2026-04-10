@@ -1,0 +1,125 @@
+{
+  "nodes": [
+    { "id": "n01", "type": "person", "label": "Ray Caldwell",     "role": "Accountant, Hargrove Capital",       "revealed": true  },
+    { "id": "n02", "type": "person", "label": "Dom Caldwell",     "role": "Ray's brother, sales manager",       "revealed": true  },
+    { "id": "n03", "type": "person", "label": "Elena Voss",       "role": "CFO, Hargrove Capital",              "revealed": false },
+    { "id": "n04", "type": "person", "label": "Victor Hargrove",  "role": "CEO, Hargrove Capital (deceased)",   "revealed": false },
+    { "id": "n05", "type": "person", "label": "Marco Reyes",      "role": "Fixer / contract operative",         "revealed": false },
+    { "id": "n06", "type": "person", "label": "Judith Crane",     "role": "Senior partner, Crane & Lowe LLP",  "revealed": false },
+    { "id": "n07", "type": "person", "label": "Owen Park",        "role": "Whistleblower, former analyst",      "revealed": false },
+    { "id": "n08", "type": "person", "label": "Sasha Merritt",    "role": "Journalist, financial desk",         "revealed": false },
+    { "id": "n09", "type": "person", "label": "Carl Droste",      "role": "Board member, Hargrove Capital",     "revealed": false },
+    { "id": "n10", "type": "person", "label": "Nina Vasquez",     "role": "Elena's personal assistant",         "revealed": false },
+    { "id": "n11", "type": "person", "label": "Patrick Lowe",     "role": "Junior partner, Crane & Lowe LLP",  "revealed": false },
+    { "id": "n12", "type": "person", "label": "Theo Hargrove",    "role": "Victor's son, trust fund",           "revealed": false },
+
+    { "id": "o01", "type": "org",      "label": "Hargrove Capital",   "role": "Private equity firm",              "revealed": true  },
+    { "id": "o02", "type": "org",      "label": "Crane & Lowe LLP",   "role": "Corporate law firm",               "revealed": true  },
+    { "id": "o03", "type": "org",      "label": "Meridian Shell Co.", "role": "Offshore holding company",         "revealed": false },
+    { "id": "o04", "type": "org",      "label": "Apex Surveillance", "role": "Private security contractor",      "revealed": false },
+
+    { "id": "l01", "type": "location", "label": "The Aldwyn Hotel",   "role": "Luxury hotel, meeting point",      "revealed": true  },
+    { "id": "l02", "type": "location", "label": "32nd Floor Office",  "role": "Hargrove Capital HQ",              "revealed": true  },
+    { "id": "l03", "type": "location", "label": "Cayman Routing Acct","role": "Offshore account address",         "revealed": false }
+  ],
+
+  "edges": [
+    { "id": "e01", "source": "n01", "target": "n02", "type": "family",    "label": "Brothers" },
+    { "id": "e02", "source": "n02", "target": "o01", "type": "associate", "label": "Works at" },
+    { "id": "e03", "source": "n01", "target": "o01", "type": "associate", "label": "Works at" },
+    { "id": "e04", "source": "n03", "target": "o01", "type": "associate", "label": "CFO of" },
+    { "id": "e05", "source": "n04", "target": "o01", "type": "associate", "label": "CEO of" },
+    { "id": "e06", "source": "n03", "target": "n04", "type": "associate", "label": "Reported to" },
+    { "id": "e07", "source": "n03", "target": "n05", "type": "romantic",  "label": "Secret affair" },
+    { "id": "e08", "source": "n05", "target": "o04", "type": "associate", "label": "Contracted by" },
+    { "id": "e09", "source": "n03", "target": "o03", "type": "financial", "label": "Directs funds to" },
+    { "id": "e10", "source": "o03", "target": "l03", "type": "financial", "label": "Routes through" },
+    { "id": "e11", "source": "n06", "target": "o02", "type": "associate", "label": "Partner at" },
+    { "id": "e12", "source": "o02", "target": "o01", "type": "financial", "label": "Legal counsel for" },
+    { "id": "e13", "source": "n06", "target": "n03", "type": "associate", "label": "Advises" },
+    { "id": "e14", "source": "n07", "target": "o01", "type": "associate", "label": "Former employee" },
+    { "id": "e15", "source": "n07", "target": "n08", "type": "associate", "label": "Source for" },
+    { "id": "e16", "source": "n08", "target": "o01", "type": "associate", "label": "Investigating" },
+    { "id": "e17", "source": "n09", "target": "o01", "type": "associate", "label": "Board member" },
+    { "id": "e18", "source": "n09", "target": "n04", "type": "associate", "label": "Old friends" },
+    { "id": "e19", "source": "n10", "target": "n03", "type": "associate", "label": "Assistant to" },
+    { "id": "e20", "source": "n11", "target": "o02", "type": "associate", "label": "Works at" },
+    { "id": "e21", "source": "n11", "target": "n06", "type": "associate", "label": "Reports to" },
+    { "id": "e22", "source": "n12", "target": "n04", "type": "family",    "label": "Son of" },
+    { "id": "e23", "source": "n12", "target": "o01", "type": "financial", "label": "Trust beneficiary" },
+    { "id": "e24", "source": "n04", "target": "l01", "type": "associate", "label": "Last seen at" },
+    { "id": "e25", "source": "n03", "target": "l01", "type": "associate", "label": "Met contact at" },
+    { "id": "e26", "source": "n05", "target": "l01", "type": "associate", "label": "Stayed at" },
+    { "id": "e27", "source": "n04", "target": "l02", "type": "associate", "label": "Office at" },
+    { "id": "e28", "source": "n03", "target": "l02", "type": "associate", "label": "Office at" },
+    { "id": "e29", "source": "n01", "target": "n03", "type": "associate", "label": "Reports to" },
+    { "id": "e30", "source": "n06", "target": "n09", "type": "associate", "label": "Known associate" }
+  ],
+
+  "scenarios": [
+    {
+      "id": "s01",
+      "title": "The Hargrove Hit",
+      "difficulty": "easy",
+      "victimNode": "n04",
+      "startNode": "n02",
+      "targetNode": "n03",
+      "suspectNode": "n05",
+      "connectionPath": ["n02", "n01", "o01", "n03"],
+      "optimalSteps": 3,
+      "handlerMessages": [
+        "Victor Hargrove is dead. Ruled a suicide — we don't buy it.",
+        "Someone inside Hargrove Capital gave the order. We don't know who.",
+        "You're starting from Dom Caldwell — Ray the accountant's brother. He works at the firm. Follow the money and the people.",
+        "Find out who hired the operative. Identify them and link them back to the hitman to close the case."
+      ],
+      "briefing": "Victor Hargrove, CEO of Hargrove Capital, was found dead in his penthouse. Officially a suicide. We believe someone inside the firm ordered it. You're starting from Dom Caldwell — brother of the firm's accountant. Find the person who hired the hitman.",
+      "resolution": "Elena Voss, CFO, had been embezzling through Meridian Shell Co. for two years. Victor was about to find out. She reached Marco Reyes through their affair — he handled the rest. Judith Crane helped her bury the paperwork. You got there."
+    },
+    {
+      "id": "s02",
+      "title": "The Shell Game",
+      "difficulty": "medium",
+      "victimNode": "n07",
+      "startNode": "n08",
+      "targetNode": "n06",
+      "suspectNode": "n03",
+      "connectionPath": ["n08", "n07", "o01", "o02", "n06"],
+      "optimalSteps": 4,
+      "handlerMessages": [
+        "The whistleblower who was feeding the press — Owen Park — has gone dark.",
+        "His contact at the financial desk, Sasha Merritt, is our way in. Start there.",
+        "We think money is being laundered through a law firm. Find who's pulling those strings.",
+        "Get to the lawyer running cover. Prove the link."
+      ],
+      "briefing": "Owen Park, a former Hargrove analyst, was about to go public with evidence of fraud. He's vanished. His journalist contact Sasha Merritt is still talking. Starting from her, trace the legal cover-up back to the partner orchestrating it.",
+      "resolution": "Judith Crane at Crane & Lowe had been structuring Meridian Shell Co. transactions for Elena Voss. When Owen Park threatened to expose the scheme, Crane advised Elena on how to silence him. The money trail through the law firm was the key."
+    },
+    {
+      "id": "s03",
+      "title": "The Inner Circle",
+      "difficulty": "hard",
+      "victimNode": "n04",
+      "startNode": "n12",
+      "targetNode": "n09",
+      "suspectNode": "n06",
+      "connectionPath": ["n12", "n04", "n09", "o01", "o02", "n06"],
+      "optimalSteps": 5,
+      "handlerMessages": [
+        "Someone on the board signed off on the Meridian transfers. We need to know who.",
+        "Victor's son Theo is our entry point — he's been asking questions about his father's estate.",
+        "The board member who approved those transfers had help from outside counsel.",
+        "Three plausible suspects. One of them connected the dots between the board and the law firm. Find the right thread — and prove it."
+      ],
+      "briefing": "The Meridian Shell Co. transfers required board approval. Someone on the board is complicit — and has outside legal cover. Starting from Theo Hargrove, Victor's son, work your way through the inner circle. Watch for red herrings — not everyone with a motive gave the order.",
+      "resolution": "Carl Droste approved the transfers, believing them legitimate — he was deceived, not complicit. The real architect was Judith Crane, who structured the approvals to implicate Droste while keeping herself shielded. Her connection to Elena Voss ran deeper than anyone knew."
+    }
+  ],
+
+  "edgeTypes": {
+    "associate": { "label": "Associates with", "color": "#185FA5" },
+    "family":    { "label": "Family",           "color": "#3B6D11" },
+    "financial": { "label": "Financial ties",   "color": "#854F0B" },
+    "romantic":  { "label": "Romantic / affair","color": "#993556" }
+  }
+}
